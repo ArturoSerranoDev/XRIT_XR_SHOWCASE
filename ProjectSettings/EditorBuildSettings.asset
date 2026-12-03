@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/00_Hub.unity
+    guid: 6b76f549bee9f774eb8b8fbe30320984
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/01_TrackingAndOrigin.unity
+    guid: 7066f260c7c052b408826cfe7a6e9236
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/02_ControllerInputAndHaptics.unity
+    guid: beff69972a10a64479343707bca12d50
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/03_InteractionEvents.unity
+    guid: 62f62e45e952cf74b810952e3d602c28
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/04_DirectGrabAndThrow.unity
+    guid: f059b13e5210dda4b80fc3b1652d53f4
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/05_RayAndFarGrab.unity
+    guid: 61eb22b49d7aa29419cdeeff65f7f6e2
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/06_PokeInteraction.unity
+    guid: 34234cf7b1d020b40a8aff809f75cdd6
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/07_GazeInteraction.unity
+    guid: 7268430cc070a1d4b8d807ef4899998d
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/08_Sockets.unity
+    guid: d13433d785d7746458b931a1123cad7e
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/09_GrabTransformers.unity
+    guid: 6ac5c32caef8d4c4f832cabc568352de
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/10_LayersAndFilters.unity
+    guid: 31f638310047f844e852e6366a6b3580
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/11_ConstrainedInteractables.unity
+    guid: c86c3879f0addf148a74b2679cc76baa
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/12_WorldSpaceUI.unity
+    guid: 0461371887f099b49a0d8b84ae0fc742
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/13_UIToolkitAndKeyboard.unity
+    guid: ab7ea3d271b5f9e4a9c1d8c1fcdb690c
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/14_Teleportation.unity
+    guid: 278ce4e74ac79da4c95bde138a15b65b
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/15_MoveTurnComfort.unity
+    guid: 2bce2511e630c4f4caef30912cc09354
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/16_Climbing.unity
+    guid: ab726a975d6f0764c996fd7a42f80f00
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/17_GrabMove.unity
+    guid: 5b0be0be1cdf089488db9838c464bdcd
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/18_GravityAndJump.unity
+    guid: 320d69a1eb6f1574b84d222fb7f75474
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/19_HandTracking.unity
+    guid: cf29f2e72f0ea2e4bae4b4793ff1226c
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/20_HandGestures.unity
+    guid: 54d98f04fdacd1b489ea86c0d6fef255
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/21_Passthrough.unity
+    guid: 4936f23dce8b79c47889b16cc0384b8c
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/22_PlaneDetection.unity
+    guid: d13346e3c4517314794cf10e714ad09e
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/23_BoundingBoxes.unity
+    guid: ffa431deddf1bcb4b9e85e7ce15b0d9f
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/24_SpatialAnchors.unity
+    guid: 5db49cd698b0e8047bf6bb9d08fc1071
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/25_SceneMeshing.unity
+    guid: b32074cfc5e2a3f4daeb948dbc688c56
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/26_Occlusion.unity
+    guid: 7348dd011c452a549a43961ccfe60268
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/27_SharedAnchors.unity
+    guid: 78a3417cefcbf52469f5ea74a925c731
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/28_CompositionLayers.unity
+    guid: a3a861e074041de46a2343e9ea1e0a8a
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/29_DisplayAndPerformance.unity
+    guid: 99b18411519950b4b9a89e250a0265b8
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/30_EscapeRoom.unity
+    guid: 4bcdf21bccb9071498cafff6c1df4c6b
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/31_TargetRange.unity
+    guid: 340628505ba217443bf100873f5a9527
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/32_PaintStudio.unity
+    guid: 4bf0a196de0e15544a6795f6603be07d
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/33_MusicRoom.unity
+    guid: 76070bc434ca45e46bd85226990428ad
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/34_ClimbingTower.unity
+    guid: a12d0b6618f0e3940a63275ac2b3f0bb
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/35_MRBallPit.unity
+    guid: 3548474a432a8c94c9da9650eb719aca
+  - enabled: 1
+    path: Assets/XRShowcase/Scenes/36_HandMagic.unity
+    guid: 9b6bc2bff3cf5ec40b622671667a747f
+  m_configObjects:
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: ef9e6654637f592418b3bfa96898c3cd, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a127016a6a8dac646b1c74ff08927e78, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 570f90827b13a8c4eac514487a69d11a, type: 2}
+  m_UseUCBPForAssetBundles: 0
